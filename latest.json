@@ -1,7 +1,7 @@
 {
-  "version": "1.0.131",
-  "build": 131,
-  "url": "https://github.com/farisemha-beep/notchly-releases/releases/download/v1.0.131/Notchly.zip",
-  "sha256": "ec804028af894c7f15b7ed7259e99db3db128f8e9eb829613a72ae7e4f00dabf",
-  "notes": "Merge pull request #32 from farisemha-beep/next-meeting"
+  "version": "1.0.132",
+  "build": 132,
+  "url": "https://github.com/farisemha-beep/notchly-releases/releases/download/v1.0.132/Notchly.zip",
+  "sha256": "a13a11e56732f88f56ef59df62af4c942a9be5fcd8a6859b78f1160ca9c04d0e",
+  "notes": "Merge pull request #34 from farisemha-beep/android-look"
 }
