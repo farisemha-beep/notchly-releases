@@ -1,7 +1,7 @@
 {
-  "version": "1.0.130",
-  "build": 130,
-  "url": "https://github.com/farisemha-beep/notchly-releases/releases/download/v1.0.130/Notchly.zip",
-  "sha256": "f3bfcc9f59eb3676780308fe75ff64d37cbf5c3e221a44b53da9cc6bcd5ae94e",
-  "notes": "Merge pull request #31 from farisemha-beep/ideabox-send"
+  "version": "1.0.131",
+  "build": 131,
+  "url": "https://github.com/farisemha-beep/notchly-releases/releases/download/v1.0.131/Notchly.zip",
+  "sha256": "ec804028af894c7f15b7ed7259e99db3db128f8e9eb829613a72ae7e4f00dabf",
+  "notes": "Merge pull request #32 from farisemha-beep/next-meeting"
 }
