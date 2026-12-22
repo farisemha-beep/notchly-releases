@@ -1,7 +1,7 @@
 {
-  "version": "1.0.127",
-  "build": 127,
-  "url": "https://github.com/farisemha-beep/notchly-releases/releases/download/v1.0.127/Notchly.zip",
-  "sha256": "1a1b912c16803895029009dab0a66db3a2466898fc8528bdd0cf9942ab64215d",
-  "notes": "New notch look, tiles as soon as a file drag starts, and LocalSend (#28)"
+  "version": "1.0.128",
+  "build": 128,
+  "url": "https://github.com/farisemha-beep/notchly-releases/releases/download/v1.0.128/Notchly.zip",
+  "sha256": "d6cbd22dc7c199be3e4b4422b7441f3b3db1571a8c403e6737f70124d06942f2",
+  "notes": "AI notifications with approve in the notch, a drop box by the pointer, and a floating lyrics window (#29)"
 }
