@@ -1,7 +1,7 @@
 {
-  "version": "1.0.126",
-  "build": 126,
-  "url": "https://github.com/farisemha-beep/notchly-releases/releases/download/v1.0.126/Notchly.zip",
-  "sha256": "7067e715ecf46467aa8836f22d20bcda9a616995569e094534e23df66748d4da",
-  "notes": "Settings: Usage bar only toggle (#27)"
+  "version": "1.0.127",
+  "build": 127,
+  "url": "https://github.com/farisemha-beep/notchly-releases/releases/download/v1.0.127/Notchly.zip",
+  "sha256": "1a1b912c16803895029009dab0a66db3a2466898fc8528bdd0cf9942ab64215d",
+  "notes": "New notch look, tiles as soon as a file drag starts, and LocalSend (#28)"
 }
