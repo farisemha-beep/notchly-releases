@@ -1,7 +1,7 @@
 {
-  "code": 2,
-  "name": "1.1",
-  "file": "android/Notchly-1.1.apk",
-  "sha256": "e4e5084bcdf4192d2be22de1117ecd3b0e097cf5200cf1de3bfb626c51cc8cef",
-  "notes": "A whole new look, and a notch around your phone's camera that shows copies, files and progress."
+  "code": 3,
+  "name": "1.2",
+  "file": "android/Notchly-1.2.apk",
+  "sha256": "ee1018fb61973ef519a52e8049b3eec833c1c153100fc57e96ab94746b100418",
+  "notes": "AI agents, music, meetings and timers in the notch, a shelf shared with your Mac, and Add to shelf in every app's Share menu. The notch hides when an app is full screen."
 }
