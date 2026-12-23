@@ -1,7 +1,7 @@
 {
-  "code": 6,
-  "name": "1.5",
-  "file": "android/Notchly-1.5.apk",
-  "sha256": "dacc65a15b69dd436252e436c20380ba34aa43fc5f24abf8e67038fa22782da5",
-  "notes": "Removed the black handle below the camera. Swipe down from just below the capsule or tap there to open Notchly."
+  "code": 7,
+  "name": "1.6",
+  "file": "android/Notchly-1.6.apk",
+  "sha256": "be24d68de9b739d4c575c4edac814da8556343de8d067014f8668f8e5348ae96",
+  "notes": "Tap or swipe down in a larger invisible area below the camera. Turn off Larger touch area in Settings to restore the previous size."
 }
