@@ -1,7 +1,7 @@
 {
-  "code": 5,
-  "name": "1.4",
-  "file": "android/Notchly-1.4.apk",
-  "sha256": "e757b74f050ad83e6e4b60639b3d633f760e394c213537ec11dbb85b478df257",
-  "notes": "Pull down from the small handle below the camera and release to open Notchly. You can still tap it to open the panel."
+  "code": 6,
+  "name": "1.5",
+  "file": "android/Notchly-1.5.apk",
+  "sha256": "dacc65a15b69dd436252e436c20380ba34aa43fc5f24abf8e67038fa22782da5",
+  "notes": "Removed the black handle below the camera. Swipe down from just below the capsule or tap there to open Notchly."
 }
