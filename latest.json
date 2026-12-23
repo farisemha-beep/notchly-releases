@@ -1,7 +1,7 @@
 {
-  "version": "1.0.132",
-  "build": 132,
-  "url": "https://github.com/farisemha-beep/notchly-releases/releases/download/v1.0.132/Notchly.zip",
-  "sha256": "a13a11e56732f88f56ef59df62af4c942a9be5fcd8a6859b78f1160ca9c04d0e",
-  "notes": "Merge pull request #34 from farisemha-beep/android-look"
+  "version": "1.0.133",
+  "build": 133,
+  "url": "https://github.com/farisemha-beep/notchly-releases/releases/download/v1.0.133/Notchly.zip",
+  "sha256": "63d48cee27e29f6231b2c85268349690dd27297af1b19da1b2d00e67b6da2a52",
+  "notes": "Merge pull request #35 from farisemha-beep/phone-listener"
 }
