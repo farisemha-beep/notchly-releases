@@ -1,7 +1,7 @@
 {
-  "code": 7,
-  "name": "1.6",
-  "file": "android/Notchly-1.6.apk",
-  "sha256": "be24d68de9b739d4c575c4edac814da8556343de8d067014f8668f8e5348ae96",
-  "notes": "Tap or swipe down in a larger invisible area below the camera. Turn off Larger touch area in Settings to restore the previous size."
+  "code": 8,
+  "name": "1.7",
+  "file": "android/Notchly-1.7.apk",
+  "sha256": "995dd82856a03cc2803e6a50fd182b998385924a211ee65b18d6e0b452a55dfa",
+  "notes": "Browse Mac and phone files in one shared shelf. Expand AI usage, use the compact music player, or tap Share and choose Quick Share to send files to nearby devices."
 }
